@@ -25,7 +25,7 @@
     {
       "name": "阿伦·威金斯",
       "englishName": "Aaron Wiggins",
-      "position": "PF",
+      "position": "SG",
       "playerType": "5",
       "rotationType": "2"
     },
@@ -76,7 +76,7 @@
       "englishName": "Ajay Mitchell",
       "position": "SG",
       "playerType": "1",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "AJ·迪班萨",
@@ -243,7 +243,7 @@
       "name": "安芬尼·西蒙斯",
       "englishName": "Anfernee Simons",
       "position": "PG",
-      "playerType": "5",
+      "playerType": "1",
       "rotationType": "2"
     },
     {
@@ -461,7 +461,7 @@
       "englishName": "Bradley Beal",
       "position": "SF",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "布兰登·卡尔森",
@@ -531,7 +531,7 @@
       "englishName": "Brook Lopez",
       "position": "C",
       "playerType": "1",
-      "rotationType": "2"
+      "rotationType": "1"
     },
     {
       "name": "布鲁克斯·巴恩希泽",
@@ -585,9 +585,9 @@
     {
       "name": "巴迪·希尔德",
       "englishName": "Buddy Hield",
-      "position": "SG",
+      "position": "SF",
       "playerType": "4",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "凯德·坎宁安",
@@ -613,9 +613,9 @@
     {
       "name": "凯莱布·马丁",
       "englishName": "Caleb Martin",
-      "position": "PF",
-      "playerType": "1",
-      "rotationType": "3"
+      "position": "SG",
+      "playerType": "4",
+      "rotationType": "1"
     },
     {
       "name": "凯莱布·威尔逊",
@@ -712,8 +712,8 @@
       "name": "卡森·华莱士",
       "englishName": "Cason Wallace",
       "position": "SG",
-      "playerType": "4",
-      "rotationType": "2"
+      "playerType": "1",
+      "rotationType": "1"
     },
     {
       "name": "塞德里克·考沃德",
@@ -1180,8 +1180,8 @@
     {
       "name": "德里克·怀特",
       "englishName": "Derrick White",
-      "position": "SG",
-      "playerType": "5",
+      "position": "PG",
+      "playerType": "4",
       "rotationType": "1"
     },
     {
@@ -1203,7 +1203,7 @@
       "englishName": "Devin Carter",
       "position": "PG",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "德文·瓦塞尔",
@@ -1728,7 +1728,7 @@
       "englishName": "Isaiah Jackson",
       "position": "C",
       "playerType": "2",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "以赛亚·乔",
@@ -1783,7 +1783,7 @@
       "name": "贾巴里·沃克",
       "englishName": "Jabari Walker",
       "position": "PF",
-      "playerType": "5",
+      "playerType": "1",
       "rotationType": "2"
     },
     {
@@ -1924,7 +1924,7 @@
       "englishName": "Jalen Smith",
       "position": "C",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "1"
     },
     {
       "name": "杰伦·萨格斯",
@@ -1943,7 +1943,7 @@
     {
       "name": "贾伦·威尔逊",
       "englishName": "Jalen Wilson",
-      "position": "SF",
+      "position": "SG",
       "playerType": "5",
       "rotationType": "3"
     },
@@ -1986,7 +1986,7 @@
       "name": "詹姆斯·哈登",
       "englishName": "James Harden",
       "position": "PG",
-      "playerType": "4",
+      "playerType": "5",
       "rotationType": "1"
     },
     {
@@ -2071,7 +2071,7 @@
       "englishName": "Javon Small",
       "position": "PG",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "贾文特·库克",
@@ -2146,7 +2146,7 @@
     {
       "name": "杰伦·泰森",
       "englishName": "Jaylon Tyson",
-      "position": "SF",
+      "position": "PF",
       "playerType": "4",
       "rotationType": "2"
     },
@@ -2160,7 +2160,7 @@
     {
       "name": "杰森·塔图姆",
       "englishName": "Jayson Tatum",
-      "position": "PF",
+      "position": "SF",
       "playerType": "1",
       "rotationType": "1"
     },
@@ -2312,6 +2312,13 @@
       "rotationType": "3"
     },
     {
+      "name": "乔纳斯·艾杜",
+      "englishName": "Jonas Aidoo",
+      "position": "C",
+      "playerType": "2",
+      "rotationType": "3"
+    },
+    {
       "name": "约纳斯·瓦兰丘纳斯",
       "englishName": "Jonas Valanciunas",
       "position": "C",
@@ -2386,7 +2393,7 @@
       "englishName": "Jordan Walsh",
       "position": "PF",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "1"
     },
     {
       "name": "何塞·阿尔瓦拉多",
@@ -2561,7 +2568,7 @@
       "englishName": "Keaton Wagler",
       "position": "SG",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "基顿·华莱士",
@@ -2923,9 +2930,9 @@
     {
       "name": "利基·布莱克",
       "englishName": "Leaky Black",
-      "position": "SF",
+      "position": "SG",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "勒布朗·詹姆斯",
@@ -2939,7 +2946,7 @@
       "englishName": "Leonard Miller",
       "position": "SF",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "利亚姆·麦克尼利",
@@ -2979,7 +2986,7 @@
     {
       "name": "吕冈茨·多尔特",
       "englishName": "Luguentz Dort",
-      "position": "SG",
+      "position": "PF",
       "playerType": "5",
       "rotationType": "2"
     },
@@ -3072,7 +3079,7 @@
       "englishName": "Marcus Sasser",
       "position": "PG",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "马库斯·斯玛特",
@@ -3086,7 +3093,7 @@
       "englishName": "Mario Hezonja",
       "position": "PF",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "马尔姜·博钱普",
@@ -3149,7 +3156,7 @@
       "englishName": "Max Christie",
       "position": "SG",
       "playerType": "5",
-      "rotationType": "1"
+      "rotationType": "3"
     },
     {
       "name": "马克西·克勒贝尔",
@@ -3175,7 +3182,7 @@
     {
       "name": "马克斯·斯特鲁斯",
       "englishName": "Max Strus",
-      "position": "SG",
+      "position": "SF",
       "playerType": "5",
       "rotationType": "2"
     },
@@ -3184,7 +3191,7 @@
       "englishName": "Meleek Thomas",
       "position": "SG",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "米卡·皮维",
@@ -3261,7 +3268,7 @@
       "englishName": "Mitchell Robinson",
       "position": "C",
       "playerType": "2",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "穆罕默德·班巴",
@@ -3380,7 +3387,7 @@
       "englishName": "Neemias Queta",
       "position": "C",
       "playerType": "2",
-      "rotationType": "2"
+      "rotationType": "1"
     },
     {
       "name": "恩法利·但特",
@@ -3394,7 +3401,7 @@
       "englishName": "Nic Claxton",
       "position": "C",
       "playerType": "2",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "尼克尔·亚历山大-沃克",
@@ -3478,7 +3485,7 @@
       "englishName": "Nique Clifford",
       "position": "SG",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "诺阿·埃森盖",
@@ -3511,7 +3518,7 @@
     {
       "name": "诺恰德·奥米尔",
       "englishName": "Norchad Omier",
-      "position": "PF",
+      "position": "SG",
       "playerType": "5",
       "rotationType": "3"
     },
@@ -3651,7 +3658,7 @@
     {
       "name": "保罗·乔治",
       "englishName": "Paul George",
-      "position": "SF",
+      "position": "SG",
       "playerType": "4",
       "rotationType": "1"
     },
@@ -3667,7 +3674,7 @@
       "englishName": "Payton Pritchard",
       "position": "PG",
       "playerType": "5",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "佩顿·桑德福特",
@@ -3747,6 +3754,13 @@
       "rotationType": "3"
     },
     {
+      "name": "拉斐尔·卡斯特罗",
+      "englishName": "Rafael Castro",
+      "position": "C",
+      "playerType": "2",
+      "rotationType": "3"
+    },
+    {
       "name": "拉希尔·弗莱明",
       "englishName": "Rasheer Fleming",
       "position": "PF",
@@ -3780,6 +3794,13 @@
       "position": "PG",
       "playerType": "5",
       "rotationType": "2"
+    },
+    {
+      "name": "里奇·桑德斯",
+      "englishName": "Richie Saunders",
+      "position": "SG",
+      "playerType": "5",
+      "rotationType": "3"
     },
     {
       "name": "莱利·米尼克斯",
@@ -3910,7 +3931,7 @@
     {
       "name": "萨姆·梅里尔",
       "englishName": "Sam Merrill",
-      "position": "SG",
+      "position": "SF",
       "playerType": "5",
       "rotationType": "2"
     },
@@ -3947,7 +3968,7 @@
       "englishName": "Scotty Pippen Jr.",
       "position": "PG",
       "playerType": "1",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "肖恩·佩杜拉",
@@ -4436,7 +4457,7 @@
       "name": "泰雷斯·马克西",
       "englishName": "Tyrese Maxey",
       "position": "PG",
-      "playerType": "4",
+      "playerType": "1",
       "rotationType": "1"
     },
     {
@@ -4519,9 +4540,9 @@
     {
       "name": "小沃尔特·克莱顿",
       "englishName": "Walter Clayton Jr.",
-      "position": "SG",
+      "position": "PG",
       "playerType": "4",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "小温德尔·卡特",
@@ -4620,6 +4641,13 @@
       "position": "SG",
       "playerType": "4",
       "rotationType": "1"
+    },
+    {
+      "name": "扎克·奥斯汀",
+      "englishName": "Zack Austin",
+      "position": "SF",
+      "playerType": "4",
+      "rotationType": "3"
     },
     {
       "name": "泽科·纳吉",
