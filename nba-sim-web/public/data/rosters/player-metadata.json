@@ -447,7 +447,7 @@
       "englishName": "Bones Hyland",
       "position": "PG",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "布雷登·史密斯",
@@ -678,7 +678,7 @@
       "englishName": "Cam Thomas",
       "position": "PG",
       "playerType": "1",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "卡姆·惠特莫尔",
@@ -1084,7 +1084,7 @@
       "englishName": "De’Aaron Fox",
       "position": "PG",
       "playerType": "4",
-      "rotationType": "1"
+      "rotationType": "2"
     },
     {
       "name": "德安德烈·艾顿",
@@ -1266,7 +1266,7 @@
       "englishName": "Donte DiVincenzo",
       "position": "PG",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "多里安·芬尼-史密斯",
@@ -1357,7 +1357,7 @@
       "englishName": "Dylan Harper",
       "position": "PG",
       "playerType": "1",
-      "rotationType": "2"
+      "rotationType": "1"
     },
     {
       "name": "戴森·丹尼尔斯",
@@ -1952,7 +1952,7 @@
       "englishName": "Jamal Cain",
       "position": "SF",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "贾马尔·穆雷",
@@ -2064,7 +2064,7 @@
       "englishName": "Jase Richardson",
       "position": "SG",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "贾冯·斯莫尔",
@@ -2092,7 +2092,7 @@
       "englishName": "Jaxson Hayes",
       "position": "C",
       "playerType": "2",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "杰登·奎因坦斯",
@@ -2148,7 +2148,7 @@
       "englishName": "Jaylon Tyson",
       "position": "PF",
       "playerType": "4",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "杰森·肯特",
@@ -2512,7 +2512,7 @@
       "englishName": "Jusuf Nurkic",
       "position": "C",
       "playerType": "3",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "卡达里·里奇蒙德",
@@ -2638,7 +2638,7 @@
       "englishName": "Keon Ellis",
       "position": "SG",
       "playerType": "5",
-      "rotationType": "2"
+      "rotationType": "3"
     },
     {
       "name": "凯沙德·约翰逊",
@@ -2685,7 +2685,7 @@
     {
       "name": "小凯文·波特",
       "englishName": "Kevin Porter Jr.",
-      "position": "PG",
+      "position": "SG",
       "playerType": "1",
       "rotationType": "2"
     },
@@ -3093,7 +3093,7 @@
       "englishName": "Mario Hezonja",
       "position": "PF",
       "playerType": "5",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "马尔姜·博钱普",
@@ -3506,7 +3506,7 @@
       "englishName": "Noah Penda",
       "position": "SF",
       "playerType": "4",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "诺兰·特拉奥雷",
@@ -4150,7 +4150,7 @@
       "englishName": "Terance Mann",
       "position": "SG",
       "playerType": "4",
-      "rotationType": "3"
+      "rotationType": "2"
     },
     {
       "name": "小特伦斯·香农",
